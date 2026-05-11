@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure perspective is inherited for 3D cards */
+.preserve-3d { transform-style: preserve-3d; }
